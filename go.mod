@@ -9,7 +9,7 @@ require github.com/goccy/go-yaml v1.19.2
 require (
 	github.com/aymanbagabas/go-udiff v0.4.2
 	github.com/cespare/xxhash/v2 v2.3.0
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/spf13/cobra v1.10.2
 	github.com/toon-format/toon-go v1.0.1
 	golang.org/x/net v0.63.0
